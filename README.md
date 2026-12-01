@@ -1,4 +1,7 @@
 Grupo: Josué Coelho, Khauã Henrique e Erik Prado
+Josué - Criou o ambiente e códigos
+Khauã - Escolheu o banco de dados, gerou os valores utilizados e auxiliou parte dos códigos
+Erik - Realizou as analises textuais e Readme 
 
 ## 1. Carregamento e limpeza dos dados
 
